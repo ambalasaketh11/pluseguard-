@@ -1,0 +1,7 @@
+{
+  "name": "PulseGuard AI",
+  "description": "An intelligent blood pressure prediction and monitoring system using AI to analyze cardiovascular health risks based on demographics and lifestyle factors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
